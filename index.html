@@ -1051,7 +1051,7 @@
             showTyping();
 
             try {
-                let response = await fetch("http://localhost:8000/chat", {
+                let response = await fetch("https://chat-bot-by-tejas.onrender.com/chat", {
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
                     body: JSON.stringify({ message: userInput })
@@ -1230,3 +1230,4 @@
     </script>
 </body>
 </html>
+
